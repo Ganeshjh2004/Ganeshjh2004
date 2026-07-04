@@ -9,7 +9,7 @@ distributed systems, APIs, and backend infrastructure.
 - 🌱 Deepening Go for backend/infra work — gRPC, microservices, PostgreSQL
 - 🎯 Targeting backend developer roles in India now, Go developer roles in
   Japan within the next couple of years
-- 📫 Reach me: **[linkedin.com/in/ganeshjhiremath]**
+- 📫 Reach me: **linkedin.com/in/ganeshjhiremath**
 
 ---
 
