@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Ganesh 👋
 
-<!--
-**Ganeshjh2004/Ganeshjh2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Engineer (Go) — final-year B.E. Information Science student building
+distributed systems, APIs, and backend infrastructure.
 
-Here are some ideas to get you started:
+- 🎓 Graduating 2026, Basaveshwar Engineering College, Bagalkot
+- 🔭 Currently building **ClauseGuard**, a production-grade AI engineering
+  portfolio project
+- 🌱 Deepening Go for backend/infra work — gRPC, microservices, PostgreSQL
+- 🎯 Targeting backend developer roles in India now, Go developer roles in
+  Japan within the next couple of years
+- 📫 Reach me: **[linkedin.com/in/ganeshjhiremath]**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![gRPC](https://img.shields.io/badge/-gRPC-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+---
+
+### Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**microservices**](https://github.com/Ganeshjh2004/microservices) | Go microservices system — GraphQL gateway routes client requests over gRPC to independent user, order, and tracking services, each with its own PostgreSQL database. Fully containerized with Docker Compose. | Go · gRPC · GraphQL · PostgreSQL · Docker |
+| [**Airbnb**](https://github.com/Ganeshjh2004/Airbnb) | Full-stack booking platform with real payment processing — Razorpay integration with server-side HMAC signature verification, Google OAuth + local auth, ownership-based authorization middleware, and automated PDF invoice + email delivery on booking confirmation. | Node.js · Express · MongoDB · Passport.js |
+| [**Pet-Clinic**](https://github.com/Ganeshjh2004/Pet-Clinic) | PostgreSQL-backed Go service for managing clinic records, built from scratch with environment-based configuration. | Go · PostgreSQL |
+| [**portfolio**](https://github.com/Ganeshjh2004/portfolio) | Personal developer portfolio site. | React · Three.js · Tailwind CSS |
+
+---
+
+### GitHub Stats
+
+![Ganesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ganeshjh2004&show_icons=true&theme=default)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ganeshjh2004&layout=compact)
