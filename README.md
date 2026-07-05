@@ -4,8 +4,6 @@ Backend Engineer (Go) — final-year B.E. Information Science student building
 distributed systems, APIs, and backend infrastructure.
 
 - 🎓 Graduating 2026, Basaveshwar Engineering College, Bagalkot
-- 🔭 Currently building **ClauseGuard**, a production-grade AI engineering
-  portfolio project
 - 🌱 Deepening Go for backend/infra work — gRPC, microservices, PostgreSQL
 - 🎯 Targeting backend developer roles in India now, Go developer roles in
   Japan within the next couple of years
