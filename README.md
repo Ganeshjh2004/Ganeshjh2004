@@ -32,7 +32,7 @@ distributed systems, APIs, and backend infrastructure.
 | [**microservices**](https://github.com/Ganeshjh2004/microservices) | Go microservices system — GraphQL gateway routes client requests over gRPC to independent user, order, and tracking services, each with its own PostgreSQL database. Fully containerized with Docker Compose. | Go · gRPC · GraphQL · PostgreSQL · Docker |
 | [**Airbnb**](https://github.com/Ganeshjh2004/Airbnb) | Full-stack booking platform with real payment processing — Razorpay integration with server-side HMAC signature verification, Google OAuth + local auth, ownership-based authorization middleware, and automated PDF invoice + email delivery on booking confirmation. | Node.js · Express · MongoDB · Passport.js |
 | [**Pet-Clinic**](https://github.com/Ganeshjh2004/Pet-Clinic) | PostgreSQL-backed Go service for managing clinic records, built from scratch with environment-based configuration. | Go · PostgreSQL |
-| [**portfolio**](https://github.com/Ganeshjh2004/portfolio) | Personal developer portfolio site. | React · Three.js · Tailwind CSS |
+
 
 ---
 
