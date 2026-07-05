@@ -36,6 +36,15 @@ distributed systems, APIs, and backend infrastructure.
 
 ---
 
+### Open Source
+
+**[GoKit-Lite](https://github.com/sgdevelopers29-afk/GoKit-Lite)** — Collaborator/maintainer
+on a modular Go toolkit for production backends (auth, caching, rate limiting,
+validation, monitoring — stdlib-first, framework-agnostic). Contributed to the
+`auth` package and codebase maintenance.
+
+---
+
 ### GitHub Stats
 
 ![Ganesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ganeshjh2004&show_icons=true&theme=default)
