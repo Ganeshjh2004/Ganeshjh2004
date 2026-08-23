@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="Ganeshjh2004's GitHub profile" src="dark_mode.svg" />
+</picture>
 # Hi, I'm Ganesh 👋
 
 Backend Engineer (Go) — final-year B.E. Information Science student building
