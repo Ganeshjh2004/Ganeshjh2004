@@ -12,8 +12,7 @@ that solve real problems.
 - 🛠️ Comfortable across the stack — Python, FastAPI, Java, Go, Node.js, and
   PostgreSQL/MongoDB — with a growing focus on backend systems, AI agents,
   and microservices
-- 🎯 Targeting software/backend developer roles in India now, with an eye on
-  Go developer roles in Japan within the next couple of years
+- 🎯 Targeting software/backend developer roles in India now
 - 📫 Reach me: **linkedin.com/in/ganeshjhiremath**
 
 ---
